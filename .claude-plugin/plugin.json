@@ -1,0 +1,1 @@
+{ "name": "token-hud", "version": "0.1.0", "description": "HUD under the prompt showing context window, 5-hour and weekly (per-model) rate limits, and cost", "types": "./types/index.d.ts" }

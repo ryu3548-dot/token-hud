@@ -1,0 +1,5 @@
+{
+  "name": "token-hud",
+  "owner": { "name": "ryu3548-dot" },
+  "plugins": [{ "name": "token-hud", "source": "./" }]
+}
