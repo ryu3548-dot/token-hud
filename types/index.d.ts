@@ -14,6 +14,7 @@ declare module 'claude-code' {
     'token-hud': {
       snap: Snapshot
       isHidden: boolean
+      calib: Record<string, { x: number; n: number }>
       base: Record<string, { usd: number; pct: number }>
       ctxHistory: number[]
       limitHistory: Record<string, number[]>

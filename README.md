@@ -7,7 +7,7 @@ A Claude Code plugin that keeps usage visible under the prompt, in the footer ro
 - Context window usage, 5-hour and weekly limits, as bars (updated after each turn).
 - Estimated dollars left in each limit and the 5-hour reset time (local time).
 - Current model, effort, and an estimated token multiplier relative to Sonnet 5.5 at medium effort.
-- `/usage` hides or shows the footer entry.
+- `/hud` hides or shows the footer entry.
 
 The dollar figures and multipliers are rough, unofficial estimates. The Pro window sizes (about $12 per 5 hours, about $155 per week) come from one third-party measurement, and the multipliers in `hooks/register.tsx` (`EFFORT_X`, `MODEL_X`, `CAP_USD`) are guesses: edit them to match your own usage.
 
